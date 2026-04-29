@@ -10,7 +10,7 @@ Bloom lets you build a beautiful 3D flower bouquet, place YouTube videos, Spotif
 No app download. No account needed. Just one HTML file.
 
 ---
-live demo: https://app.netlify.com/projects/bloomms
+live demo: https://bloomms.netlify.app
 ## Features
 
 ### Phase 1 — The Bouquet
